@@ -1,0 +1,11 @@
+build/
+dist/
+*.egg-info/
+*.so
+*.pyc
+__pycache__/
+.pytest_cache/
+.ninja_log
+.ninja_deps
+work/
+outputs/
